@@ -2,6 +2,10 @@
 
 I captured a DNS lookup for `collin.edu` and used Wireshark to see what my computer asked for and what the DNS resolver returned.
 
+## Why I did this lab
+
+I wanted to see what happens between typing a domain name and getting an IP address back. Matching the query to its reply helped me understand where the addresses in `nslookup` came from. If a website fails to load, I can use the same check to see whether DNS returned an address before investigating the connection to the web server.
+
 ## How I captured it
 
 1. I started a Wireshark capture on my Wi-Fi interface.

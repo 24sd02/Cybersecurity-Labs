@@ -5,3 +5,4 @@ Hello I am Senih, I'm studying my Bachelors of cybersecurity at Collin & documen
 ## Projects
 
 - [DNS Packet Analysis with Wireshark](wireshark-dns/README.md) · I captured a DNS lookup for `collin.edu`, matched the query to its reply, and identified the three IPv4 addresses returned.
+- [Troubleshooting Linux File Permissions](linux-permissions/README.md) · I diagnosed a read error and restored access for the file owner.
