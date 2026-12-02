@@ -1,6 +1,6 @@
-# Cybersecurity Labs
+# 🤖 Cybersecurity Labs
 
-I'm a cybersecurity student documenting what I learn through hands-on labs in Wireshark, Linux, and networking.
+Hello I am Senih, I'm a cybersecurity student documenting what I learned during my hand on labs in Wireshark, Linux, and networking at Collin.
 
 ## Projects
 
